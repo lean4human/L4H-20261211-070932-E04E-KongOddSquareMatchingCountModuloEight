@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-070932-E04E-KongOddSquareMatchingCountModuloEight",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $k$ be a nonnegative integer. The square grid has $(2k+1)\\times(2k+1)$ cells, with an edge between any two cells sharing a side. A near-perfect matching is a set of edges that covers every vertex exactly once except for a single unmatched vertex. Write $a(2k+1)$ for the total number of near-perfect matchings of the grid, with every possible position of the unmatched vertex included.\n\nFor every $k\\geq 0$, is there a nonnegative integer $c_k$ such that\n$$\na(2k+1)=2^k c_k \\qquad\\text{and}\\qquad c_k\\equiv 1\\pmod{8}?\n$$",
+          "title": "Kong’s modulo eight conjecture for near-perfect matchings of odd square grids",
+          "value": "The conjecture specifies the residue modulo eight of the total near-perfect matching count of every odd square grid after dividing out the prescribed power of two. It strengthens the oddness proved by Byun and Goddard."
+        },
+        "zh": {
+          "statement": "设 $k$ 为非负整数。正方形网格有 $(2k+1)\\times(2k+1)$ 个格子，以格子为顶点，共边的格子之间连边。近完美匹配是一组边，恰有一个顶点未被覆盖，其余每个顶点恰被覆盖一次。记 $a(2k+1)$ 为该网格的近完美匹配总数，计入未匹配顶点位于任意格子的所有匹配。\n\n对每个 $k\\geq 0$，是否都存在非负整数 $c_k$，使得\n$$\na(2k+1)=2^k c_k ,\\qquad c_k\\equiv 1\\pmod{8}\n$$",
+          "title": "Kong 关于奇尺寸正方形网格近完美匹配总数的模八猜想",
+          "value": "该猜想给出每个奇尺寸正方形网格的近完美匹配总数除以指定二的幂后的模八余数，加强了 Byun 与 Goddard 已证的奇性结论。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Yong Kong"
+        ],
+        "locator": "Section Two, page Four, Conjecture One of arXiv:2502.05918v2. The paper attributes this conjecture to Yong Kong in reference Seven.",
+        "path": "README.md",
+        "prior_credit": "Yong Kong posed this conjecture. Byun and Goddard restate it, prove the oddness of the normalized total in Theorem Two, and show in Theorem Three that stronger divisibility for noncentral holes on the middle row or column would imply the conjecture. Qihang Wang is credited in the literature record with that divisibility theorem and its application to the conjecture.",
+        "revision": "012b806fd6ae4d853dd11cf0535eee1767a1105d",
+        "sha256": "e19df4f9095b5a0b38a1db6f10bf0967819cf32c6384af24287b4d1ea40a730d"
+      },
+      "state": "preparing",
+      "target_digest": "fb145bb4d20c64db3c8e083c67c9694f391f4775d4e513e81a8141edf7e98d1b"
+    }
+  }
 }
