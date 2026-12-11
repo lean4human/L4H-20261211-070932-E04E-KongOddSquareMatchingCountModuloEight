@@ -26,13 +26,14 @@
       },
       "source": {
         "authors": [
-          "Yong Kong"
+          "Seok Hyun Byun",
+          "Wayne Goddard"
         ],
-        "locator": "Section Two, page Four, Conjecture One of arXiv:2502.05918v2. The paper attributes this conjecture to Yong Kong in reference Seven.",
+        "locator": "Section Two, page four, Conjecture One of the June 2025 arXiv revision, where Byun and Goddard explicitly formulate the modulo-eight statement as a consequence of Yong Kong’s stronger conjecture.",
         "path": "README.md",
-        "prior_credit": "Yong Kong posed this conjecture. Byun and Goddard restate it, prove the oddness of the normalized total in Theorem Two, and show in Theorem Three that stronger divisibility for noncentral holes on the middle row or column would imply the conjecture. Qihang Wang is credited in the literature record with that divisibility theorem and its application to the conjecture.",
-        "revision": "012b806fd6ae4d853dd11cf0535eee1767a1105d",
-        "sha256": "e19df4f9095b5a0b38a1db6f10bf0967819cf32c6384af24287b4d1ea40a730d"
+        "prior_credit": "Yong Kong posed the stronger modulo-twenty-four conjecture in 2006. Byun and Goddard explicitly formulated the weaker modulo-eight statement as Conjecture One, established oddness and gave the reduction in Theorem Three. Qihang Wang proved the additional fixed-hole divisibility and its implication for the weaker congruence.",
+        "revision": "bbf5481f94e08200ae25ef2498e3f59690a66898",
+        "sha256": "da1be6f07f2ee8fae7f33242bc1fc9e6c3572604fa7253e341a24d5b54bd844d"
       },
       "state": "preparing",
       "target_digest": "fb145bb4d20c64db3c8e083c67c9694f391f4775d4e513e81a8141edf7e98d1b"
